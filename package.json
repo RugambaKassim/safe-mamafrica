@@ -1,0 +1,15 @@
+{
+  "name": "@rugambakassim/sms-follow-up",
+  "version": "0.1.0",
+  "description": "Build a follow-up queue from check-in and SMS event metadata.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/queue.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/build.js"
+  },
+  "engines": {"node": ">=20"},
+  "repository": {"type":"git","url":"git+https://github.com/RugambaKassim/safe-mamafrica.git"}
+}
